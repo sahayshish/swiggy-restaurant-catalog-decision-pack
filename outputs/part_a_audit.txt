@@ -1,0 +1,3 @@
+city_noncanonical_rows = 91
+cuisine_noncanonical_rows = 84
+is_chain_noncanonical_rows = 89
