@@ -2,83 +2,57 @@
 
 ## 1. Cuisine Performance
 
-North Indian cuisine generates the highest total monthly
-orders at 97,609, while Biryani generates the highest
-average monthly orders per restaurant at 590.3534.
+North Indian cuisine leads in total monthly orders with 97,609 orders. However, Biryani receives the highest average monthly orders per restaurant at 590.3534.
 
-North Indian has 192 restaurant listings compared with
-Biryani's 116. This explains why a cuisine can lead in
-total orders without leading in orders per restaurant.
+North Indian has 192 restaurant listings, while Biryani has 116. This shows why total orders alone may not be the best measure for comparing cuisine performance. A cuisine with more restaurants can generate higher total orders even if its average demand per restaurant is lower.
 
 ## 2. Price-tier and Combination Performance
 
-Mid-tier restaurants perform best, with an average
-of 433.1409 monthly orders per restaurant.
+Mid-tier restaurants receive the highest average monthly orders at 433.1409 per restaurant.
 
-The highest-performing eligible cuisine-price combination
-is Biryani | Mid, with 627.2469 average monthly orders
-per restaurant.
+Among cuisine-price combinations with at least 10 restaurant listings, Mid-tier Biryani performs the best, averaging 627.2469 monthly orders per restaurant.
 
 ## 3. Hypothesis Test 1: Premium vs Mid
 
-H0: Mean monthly orders of Premium restaurants are
-greater than or equal to Mid-tier restaurants.
+**H0:** Mean monthly orders of Premium restaurants are greater than or equal to those of Mid-tier restaurants.
 
-H1: Mean monthly orders of Premium restaurants are
-lower than Mid-tier restaurants.
+**H1:** Mean monthly orders of Premium restaurants are lower than those of Mid-tier restaurants.
 
-Significance level: 0.05
+**Significance level:** 0.05
 
-One-tailed p-value: 0.0000 (rounded to four decimal places).
+**One-tailed p-value:** 0.0000 (rounded to four decimal places).
 
-Decision: Reject H0.
+**Decision:** Reject H0.
 
-Premium restaurants average 325.3695 monthly orders,
-compared with 433.1409 for Mid-tier restaurants.
+Premium restaurants receive an average of 325.3695 monthly orders, while Mid-tier restaurants receive 433.1409.
 
-There is statistically significant evidence that Premium
-restaurants receive fewer average orders than Mid-tier
-restaurants.
+Since the p-value is below the significance level of 0.05, there is sufficient statistical evidence that Premium restaurants receive fewer average monthly orders than Mid-tier restaurants.
 
-A Type I error would occur if we concluded that Premium
-restaurants receive fewer average orders when their actual
-population mean is greater than or equal to that of
-Mid-tier restaurants.
+A Type I error would mean concluding that Premium restaurants receive fewer orders when their actual population mean is equal to or higher than that of Mid-tier restaurants.
 
 ## 4. Hypothesis Test 2: Pizza vs Mughlai
 
-H0: Mean monthly orders of Pizza restaurants are greater
-than or equal to Mughlai restaurants.
+**H0:** Mean monthly orders of Pizza restaurants are greater than or equal to those of Mughlai restaurants.
 
-H1: Mean monthly orders of Pizza restaurants are lower
-than Mughlai restaurants.
+**H1:** Mean monthly orders of Pizza restaurants are lower than those of Mughlai restaurants.
 
-Significance level: 0.05
+**Significance level:** 0.05
 
-One-tailed p-value: 0.4979.
+**One-tailed p-value:** 0.4979.
 
-Decision: Fail to reject H0.
+**Decision:** Fail to reject H0.
 
-There is insufficient statistical evidence to conclude
-that Pizza restaurants receive fewer average monthly
-orders than Mughlai restaurants.
+Since the p-value is greater than 0.05, there is insufficient statistical evidence to conclude that Pizza restaurants receive fewer average monthly orders than Mughlai restaurants.
 
-Failing to reject H0 does not prove that Pizza performs
-at least as well as Mughlai or that both cuisines
-are equally popular.
+This does not prove that both cuisines are equally popular or that Pizza performs better than or equal to Mughlai.
 
-A Type II error would occur if Pizza restaurants actually
-received fewer average orders than Mughlai restaurants,
-but our test failed to detect the difference.
+A Type II error would occur if Pizza restaurants actually received fewer average orders than Mughlai restaurants, but the statistical test failed to detect that difference.
 
 ## 5. Correlation and Causation
 
-City is a potential lurking variable because different
-cities may have different customer demand and restaurant
-price distributions.
+City could be a lurking variable because customer demand and restaurant price distributions may vary across cities.
 
-The observed relationship between price tier and order
-volume does not establish causation.
+Although the analysis shows a relationship between price tier and order volume, we cannot conclude that price alone causes the difference in restaurant orders.
 
 ## Data Sources
 
