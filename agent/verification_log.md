@@ -2,8 +2,7 @@
 
 ## Objective
 
-Verify the accuracy of the guided AI response against
-the independently calculated project results.
+The purpose of this verification is to check whether the AI-generated recommendations are supported by the results calculated in the project.
 
 ## 1. Claim Verification
 
@@ -18,57 +17,18 @@ the independently calculated project results.
 | 7 | Mughlai leads fourth-ranked Desserts by 0.0263 points. | outputs/part_c_scores.csv: 0.2326 - 0.2063 = 0.0263 | supported |
 | 8 | The Pizza versus Mughlai test fails to reject H0. | outputs/part_b_results.txt: test2_p_one_tail = 0.4979; test2_reject_h0 = no | supported |
 | 9 | South Indian appears in the top three in two of the four scenarios. | outputs/part_c_results.txt: Base and Demand rankings include South Indian. | supported |
-| 10 | South Indian's larger restaurant count causes it to drop out under Quality and Headroom. | outputs/part_c_results.txt confirms the ranking changes, but changes in multiple scoring weights prevent isolation of restaurant count as the sole explanation. | unsupported |
+| 10 | South Indian's larger restaurant count causes it to drop out under Quality and Headroom. | outputs/part_c_results.txt confirms the ranking changes, but the analysis does not isolate the individual effect of restaurant count. | unsupported |
 
 ## 2. Defects Identified
 
-### Defect 1: Unsupported baseline recommendations
+### Defect 1: Recommendations outside the project scope
 
-The baseline assistant recommended Korean, Mexican and
-Vietnamese cuisines. None of these cuisines appears in
-the 12-cuisine project dataset.
+In the baseline experiment, the AI recommended Korean, Mexican and Vietnamese cuisines. However, none of these cuisines is included in the 12-cuisine synthetic dataset.
 
-These recommendations are therefore unsupported for
-this particular synthetic business analysis.
+Without access to the project data, the AI provided general recommendations that did not address our specific business analysis.
 
-### Defect 2: External data unavailable for verification
+### Defect 2: Unverified external information
 
-The baseline assistant cited growth indices such as
-17x for Korean and 6x for Vietnamese cuisine.
+The baseline response mentioned growth indices of 17x for Korean cuisine and 6x for Vietnamese cuisine.
 
-These figures cannot be verified using the committed
-project outputs. This does not establish that the
-external figures are false, but they cannot be used as
-evidence for this project's decision.
-
-### Defect 3: Over-attribution in the guided response
-
-The guided assistant attributed South Indian's loss of
-ranking under alternative scenarios to its existing
-restaurant count.
-
-However, multiple weights change across the scenarios,
-so the restaurant count alone cannot be identified as
-the sole explanation for the ranking change.
-
-## 3. Baseline versus Guided Comparison
-
-The baseline response relied on external information and
-recommended cuisines outside the scope of our dataset.
-
-The grounding pack improved the relevance, numerical
-accuracy and traceability of the guided recommendations.
-
-However, grounding did not eliminate the need for human
-verification, particularly when interpreting why rankings
-change across different scenarios.
-
-## 4. Human Accountability
-
-The AI assistant operates as a Level 2 Co-pilot.
-
-The analyst remains responsible for validating all claims,
-checking source files and communicating uncertainty.
-
-Final catalog investment decisions remain with the
-category lead.
+These figures cannot be checked against our project outputs
