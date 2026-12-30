@@ -31,4 +31,26 @@ Without access to the project data, the AI provided general recommendations that
 
 The baseline response mentioned growth indices of 17x for Korean cuisine and 6x for Vietnamese cuisine.
 
-These figures cannot be checked against our project outputs
+These figures cannot be checked against our project outputs. They may be relevant to external market research, but they cannot be treated as verified evidence for this project.
+
+### Defect 3: Unsupported explanation in the guided response
+
+The guided response attributed South Indian's drop in ranking to its larger number of existing restaurants.
+
+However, several scoring weights change across the alternative scenarios. While the change in ranking is correct, the analysis does not establish that restaurant count alone explains it.
+
+## 3. Baseline versus Guided Comparison
+
+The baseline experiment showed that an AI assistant without project-specific information can provide recommendations that fall outside the scope of the analysis.
+
+Providing the grounding pack improved the relevance, accuracy and traceability of the recommendations.
+
+However, the guided experiment also showed that even when the numerical results are correct, AI-generated explanations still need to be verified independently.
+
+## 4. Human Accountability
+
+The AI assistant operates as a Level 2 Co-pilot and supports the analyst rather than replacing human decision-making.
+
+The analyst is responsible for checking the data, verifying AI-generated claims and explaining the limitations of the analysis.
+
+The final decision on catalog investment remains with the category lead.
